@@ -45,7 +45,12 @@ This is the best thing to come out of WV since the invention of coal.
 
   <img src="images/image-20211123120913273.png" alt="image-20211123120913273" style="zoom:67%;" />
 
-- Dump the dough out onto the counter. To get all the rolls the exact same size, just cut the dough in half with the dough scraper, over and over, until each piece is the size you like. No weighing or sizing required. My sister showed me this one. Once they are the size you like, start rolling pepperoni into each piece.  You can make these as big or small as you like but the more pepperoni you can fit in there the better the  rolls will be.
+- Dump the dough out onto the counter. To get all the rolls the exact same size, just cut the dough in half with the dough scraper, over and over, until each piece is the size you like. No weighing or sizing required. My sister showed me this one. Once they are the size you like, start rolling pepperoni into each piece.
+
+This is my perfect roll maker.
+
+![perfect roll maker](images/perfect-roll-maker.jpg)
+  You can make these as big or small as you like but the more pepperoni you can fit in there the better the  rolls will be.
     <img src="images/ROLL.JPG" alt="ROLL" style="zoom:67%;" />
 
 - Arrange the rolls on a pan about 1/4 inch apart.  My sister gives me crap about using this round pizza pan, but I like it because it is heavy gauge steel meant for baking deep dish pizzas.  This gives the bottom of the rolls a good crust. 
@@ -59,3 +64,10 @@ This is the best thing to come out of WV since the invention of coal.
 - If you happened to have made chili at the same time you now have the perfect roll to dunk into it! 
   ![image-20211123121656279](images/image-20211123121656279.png)
 
+Don't these look orderly.
+
+![orderly rolls](images/orderly-rolls.jpg)
+
+**Bonus round:** Once cooked you can cut them open and put the chili right inside! Cover with provolone or mozzarella and heat in the oven. This is how it's done in Fairmont, WV. The undisputed pepperoni roll capital of the world!
+
+![chili cheese rolls](images/chili-cheese-rolls.jpg)
