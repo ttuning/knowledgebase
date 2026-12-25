@@ -41,11 +41,11 @@ This is the best thing to come out of WV since the invention of coal.
 
 - While the dough is raising, it is time to cut up the pepperoni.  First realize the sticks of pepperoni have plastic as well as skin on it.  You need to get both of these things off before cooking with it.
     <img src="images/SKIN.JPG" alt="SKIN" style="zoom:33%;" />  
-  You can use pepperoni that is pre-cup but I find that to be dried out.  The oil seeping out of the pepperoni into the bread is where all the flavor comes from.  If the pepperoni is dry you loose half the flavor. 
+  You can use pepperoni that is pre-cut but I find that to be dried out.  The oil seeping out of the pepperoni into the bread is where all the flavor comes from.  If the pepperoni is dry you loose half the flavor. 
 
   <img src="images/image-20211123120913273.png" alt="image-20211123120913273" style="zoom:67%;" />
 
-- Dump the dough out onto the counter and start rolling pepperoni into it.  You can make these as big or small as you like but the more pepperoni you can fit in there the better the  rolls will be.
+- Dump the dough out onto the counter. To get all the rolls the exact same size, just cut the dough in half with the dough scraper, over and over, until each piece is the size you like. No weighing or sizing required. My sister showed me this one. Once they are the size you like, start rolling pepperoni into each piece.  You can make these as big or small as you like but the more pepperoni you can fit in there the better the  rolls will be.
     <img src="images/ROLL.JPG" alt="ROLL" style="zoom:67%;" />
 
 - Arrange the rolls on a pan about 1/4 inch apart.  My sister gives me crap about using this round pizza pan, but I like it because it is heavy gauge steel meant for baking deep dish pizzas.  This gives the bottom of the rolls a good crust. 
