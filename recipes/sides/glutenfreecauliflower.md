@@ -1,6 +1,6 @@
 # Gluten Free Cauliflower
 
-Attempted a gluten free cauliflower side dish. The sweet condensed milk was on purpose. Family liked it.
+Gluten free cauliflower side dish. Family liked it.
 
 ![Everything laid out](images/cauliflower-ingredients.jpg)
 
@@ -10,7 +10,7 @@ Attempted a gluten free cauliflower side dish. The sweet condensed milk was on p
 - **Bacon:** 8 sticks, pre fried
 - **Butter:** half a stick
 - **Arrowroot:** 2 tablespoons (instead of flour, to keep it gluten free)
-- **Sweetened condensed milk:** 1 whole can
+- **Evaporated milk:** 1 whole can
 - **Heavy cream:** 1 small container
 - **Cheese:** shredded cheddar, a big bowlful, plus parmesan, and more cheddar for the top
 - **Spices:** garlic powder, onion powder, paprika, chili powder
@@ -24,9 +24,8 @@ Attempted a gluten free cauliflower side dish. The sweet condensed milk was on p
 ![Cauliflower cut up](images/cauliflower-cut-up.jpg)
 
 - Fry the bacon first and set it aside.
-- Melt the butter, stir in the arrowroot and spices, then the whole can of condensed milk and the cream.
+- Melt the butter, stir in the arrowroot and spices, then the whole can of evaporated milk and the cream.
 
-![Condensed milk going in](images/condensed-milk-going-in.jpg)
 
 - Stir in the cheese until it melts into a sauce.
 - Fold the cauliflower into the sauce.
@@ -43,3 +42,4 @@ Attempted a gluten free cauliflower side dish. The sweet condensed milk was on p
 
 - The arrowroot didn't work as well as flour.
 - The cheddar cheese had too much oil in it. Cheese should be Colby Jack, mozzarella and cheddar.
+- First time I grabbed sweetened condensed milk at the store instead of evaporated. Family liked it anyway, but evaporated is the right can.
