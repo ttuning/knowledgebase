@@ -12,7 +12,7 @@ Gluten free cauliflower side dish. Family liked it.
 - **Arrowroot:** 2 tablespoons (instead of flour, to keep it gluten free)
 - **Evaporated milk:** 1 whole can
 - **Heavy cream:** 1 small container
-- **Cheese:** Colby Jack and mozzarella, less cheddar (a big bowlful all together), plus parmesan, and more for the top
+- **Cheese:** Colby Jack and mozzarella, less cheddar (a big bowlful all together), and more for the top
 - **Spices:** garlic powder, onion powder, paprika, chili powder
 
 ![Bacon and spices](images/bacon-and-spices.jpg)
