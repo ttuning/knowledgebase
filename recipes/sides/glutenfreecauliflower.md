@@ -9,7 +9,7 @@ Gluten free cauliflower side dish. Family liked it.
 - **Cauliflower:** 2 heads
 - **Bacon:** 8 sticks, pre fried
 - **Butter:** half a stick
-- **Arrowroot:** 2 tablespoons (instead of flour, to keep it gluten free)
+- **Cornstarch:** 2 tablespoons (instead of flour, to keep it gluten free) Make a slurry and add it after the cream.
 - **Evaporated milk:** 1 whole can
 - **Heavy cream:** 1 small container
 - **Cheese:** Colby Jack and mozzarella, less cheddar (a big bowlful all together), and more for the top
@@ -24,7 +24,7 @@ Gluten free cauliflower side dish. Family liked it.
 ![Cauliflower cut up](images/cauliflower-cut-up.jpg)
 
 - Fry the bacon first and set it aside.
-- Melt the butter, stir in the arrowroot and spices, then the whole can of evaporated milk and the cream.
+- Melt the butter, stir in spices, then the whole can of evaporated milk and the cream.
 
 
 - Stir in the cheese until it melts into a sauce.
