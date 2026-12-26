@@ -1,4 +1,4 @@
-# Gluten Free Cauliflower
+# Gluten Free Cheesy Cauliflower with Bacon
 
 Gluten free cauliflower side dish. Family liked it.
 
@@ -43,3 +43,4 @@ Gluten free cauliflower side dish. Family liked it.
 - The arrowroot didn't work as well as flour.
 - The cheddar cheese had too much oil in it. Cheese should be Colby Jack, mozzarella and cheddar.
 - First time I grabbed sweetened condensed milk at the store instead of evaporated. Family liked it anyway, but evaporated is the right can.
+- I am thinking small chunks of ham would also be good instead of the bacon.  Something to try anyway.  
