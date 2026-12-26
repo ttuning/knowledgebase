@@ -1,6 +1,6 @@
 # Gluten Free Cheesy Cauliflower with Bacon
 
-Gluten free cauliflower side dish. Family liked it.
+Gluten free cauliflower side dish. My goal here was to take a classic Mac and Cheese recipe and swap the noodles for cauliflower and the flour for cornstarch.  It mostly worked.  Family liked it.
 
 ![Everything laid out](images/cauliflower-ingredients.jpg)
 
