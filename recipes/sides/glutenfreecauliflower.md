@@ -1,0 +1,45 @@
+# Gluten Free Cauliflower
+
+Attempted a gluten free cauliflower side dish. The sweet condensed milk was on purpose. Family liked it.
+
+![Everything laid out](images/cauliflower-ingredients.jpg)
+
+### Ingredients
+
+- **Cauliflower:** 2 heads
+- **Bacon:** 8 sticks, pre fried
+- **Butter:** half a stick
+- **Arrowroot:** 2 tablespoons (instead of flour, to keep it gluten free)
+- **Sweetened condensed milk:** 1 whole can
+- **Heavy cream:** 1 small container
+- **Cheese:** shredded cheddar, a big bowlful, plus parmesan, and more cheddar for the top
+- **Spices:** garlic powder, onion powder, paprika, chili powder
+
+![Bacon and spices](images/bacon-and-spices.jpg)
+
+### Instructions
+
+- Cut the cauliflower into florets and boil 8 minutes. Doesn't need to be done.
+
+![Cauliflower cut up](images/cauliflower-cut-up.jpg)
+
+- Fry the bacon first and set it aside.
+- Melt the butter, stir in the arrowroot and spices, then the whole can of condensed milk and the cream.
+
+![Condensed milk going in](images/condensed-milk-going-in.jpg)
+
+- Stir in the cheese until it melts into a sauce.
+- Fold the cauliflower into the sauce.
+
+![Cauliflower in cheese sauce](images/cauliflower-in-cheese-sauce.jpg)
+
+- Put it in a baking dish. Top with more cheddar and the bacon.
+
+![Topped casserole](images/topped-casserole.jpg)
+
+- Just broil in the oven to melt the cheese on top. 20 minutes maybe.
+
+### Notes for next time
+
+- The arrowroot didn't work as well as flour.
+- The cheddar cheese had too much oil in it. Cheese should be Colby Jack, mozzarella and cheddar.
