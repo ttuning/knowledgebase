@@ -12,7 +12,7 @@ Gluten free cauliflower side dish. Family liked it.
 - **Arrowroot:** 2 tablespoons (instead of flour, to keep it gluten free)
 - **Evaporated milk:** 1 whole can
 - **Heavy cream:** 1 small container
-- **Cheese:** shredded cheddar, a big bowlful, plus parmesan, and more cheddar for the top
+- **Cheese:** Colby Jack and mozzarella, less cheddar (a big bowlful all together), plus parmesan, and more for the top
 - **Spices:** garlic powder, onion powder, paprika, chili powder
 
 ![Bacon and spices](images/bacon-and-spices.jpg)
@@ -32,7 +32,7 @@ Gluten free cauliflower side dish. Family liked it.
 
 ![Cauliflower in cheese sauce](images/cauliflower-in-cheese-sauce.jpg)
 
-- Put it in a baking dish. Top with more cheddar and the bacon.
+- Put it in a baking dish. Top with more cheese and the bacon.
 
 ![Topped casserole](images/topped-casserole.jpg)
 
