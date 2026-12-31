@@ -30,3 +30,7 @@ The reverse sear almost lit the kitchen on fire. I will have to work on that par
 6. Rest, then carve. Pink edge to edge. The outer edge was very tasty.
 
 ![Carved, pink edge to edge](images/roast-carved-pink.jpg)
+
+In the end the prime rib almost melted in your mouth and the crust was delicious. Served with roasted corn and carrots and a Caesar salad.
+
+![Plated, with roasted corn and carrots and a Caesar salad](images/roast-plated.jpg)
